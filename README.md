@@ -209,11 +209,10 @@ The application utilizes six MongoDB collections modeled via Mongoose to maintai
 
 ---
 
-## 👨‍💻 Author & Credits
+## 👨‍💻 Author
 
-*   **Jitesh Bhakat** (Creator & Full-stack Architect)
-    *   GitHub: [Jitesh8260](https://github.com/Jitesh8260)
-    *   LinkedIn: [Jitesh Kumar](https://www.linkedin.com/in/jitesh-kumar-2521b7249/)
+*   **ns1903372-dot**
+    *   GitHub: [ns1903372-dot](https://github.com/ns1903372-dot)
 
 ---
 
